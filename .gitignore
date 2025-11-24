@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+myvenv/
+.env
+
+# Environment variables
+*.env
+
+# SQLite database files (if you use SQLite locally)
+*.db
+*.sqlite3
+
+# Postgres dump files
+*.sql
+
+# Logs
+*.log
+
+# Unit test / coverage reports
+.coverage
+htmlcov/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+
+# FastAPI / Uvicorn
+*.pid
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Migrations (if you use Alembic, keep only versions you want tracked)
+alembic/versions/*.pyc
